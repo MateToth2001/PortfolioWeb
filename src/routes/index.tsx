@@ -159,7 +159,7 @@ function Index() {
               />
               <div className="absolute -bottom-2 -right-2 z-20 rounded-2xl bg-card px-3 py-2 text-xs font-bold shadow-soft">
                 <MapPin className="mr-1 inline h-3 w-3 text-accent" />
-                Balatonfüred, HU
+                Budapest, HU
               </div>
             </div>
           </div>
@@ -376,7 +376,7 @@ function Index() {
       {/* FOOTER */}
       <footer className="border-t border-border bg-secondary py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-sm text-secondary-foreground/70 md:flex-row">
-          <p>© {new Date().getFullYear()} tothmate.portfolio</p>
+          <p>© {new Date().getFullYear()} TóthMáté-Digital</p>
         </div>
       </footer>
     </div>

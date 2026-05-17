@@ -37,7 +37,7 @@ export const dict = {
   },
   projects: {
     eyebrow: { hu: "Projektek", en: "Projects" },
-    title: { hu: "Néhány kedvenc munkám", en: "A few favorite builds" },
+    title: { hu: "Munkáim", en: "A few favorite builds" },
     view: { hu: "Megnézem", en: "View project" },
     items: [
       {
