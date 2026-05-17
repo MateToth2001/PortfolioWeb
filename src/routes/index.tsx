@@ -28,13 +28,13 @@ import project3 from "@/assets/project-3.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Marci Balaton — Webfejlesztő balatoni apartmanoknak" },
+      { title: "Tóth Máté Portfólió Oldala" },
       {
         name: "description",
         content:
-          "Playful, modern websites for Lake Balaton apartments and vacation rentals. Bilingual HU/EN portfolio of Marci, a friendly Balaton-based web developer.",
+          "Playful, modern websites for Lake Balaton apartments and vacation rentals. Bilingual HU/EN portfolio of Tóth Máté, a friendly Balaton-based web developer.",
       },
-      { property: "og:title", content: "Marci Balaton — Web developer for lakeside rentals" },
+      { property: "og:title", content: "Tóth Máté — Web developer for lakeside rentals" },
       {
         property: "og:description",
         content: "Bilingual HU/EN portfolio for a web developer specializing in Lake Balaton vacation rentals.",
@@ -84,13 +84,6 @@ function Index() {
 
         <div className="relative mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-12 md:items-center">
           <div className="md:col-span-7">
-            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/70 px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-primary backdrop-blur">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inset-0 animate-ping rounded-full bg-accent opacity-75" />
-                <span className="relative h-2 w-2 rounded-full bg-accent" />
-              </span>
-              {t(lang, dict.hero.badge)}
-            </span>
             <p className="mt-6 font-display text-2xl text-foreground/70 md:text-3xl">
               {t(lang, dict.hero.hi)}
             </p>
@@ -158,7 +151,7 @@ function Index() {
               <div className="absolute inset-0 rounded-full bg-sand ring-wave" />
               <img
                 src={portrait}
-                alt="Marci portrait"
+                alt="Tóth Máté portrait"
                 width={768}
                 height={768}
                 loading="lazy"
@@ -308,11 +301,11 @@ function Index() {
             <p className="mt-4 text-lg text-foreground/70">{t(lang, dict.contact.sub)}</p>
 
             <div className="mt-6 space-y-2 text-sm font-semibold text-foreground/80">
-              <a href="mailto:hello@marci.balaton" className="flex items-center gap-2 hover:text-accent">
-                <Mail className="h-4 w-4 text-accent" /> hello@marci.balaton
+              <a href="mailto:tmate2001@gmail.com" className="flex items-center gap-2 hover:text-accent">
+                <Mail className="h-4 w-4 text-accent" /> tmate2001@gmail.com
               </a>
               <p className="flex items-center gap-2">
-                <MapPin className="h-4 w-4 text-accent" /> Balatonfüred, Hungary
+                <MapPin className="h-4 w-4 text-accent" /> Magyarország, Budapest
               </p>
             </div>
 
@@ -337,9 +330,6 @@ function Index() {
             onSubmit={onSubmit}
             className="relative rounded-3xl border border-border bg-card p-6 shadow-soft md:p-8"
           >
-            <div className="absolute -top-4 -right-4 rounded-full bg-accent px-3 py-1.5 text-xs font-black uppercase text-accent-foreground shadow-soft">
-              {lang === "hu" ? "ingyen kávé ☕" : "free coffee ☕"}
-            </div>
             <div className="space-y-4">
               <label className="block">
                 <span className="mb-1.5 block text-xs font-bold uppercase tracking-wider text-foreground/60">
@@ -386,10 +376,7 @@ function Index() {
       {/* FOOTER */}
       <footer className="border-t border-border bg-secondary py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-sm text-secondary-foreground/70 md:flex-row">
-          <p>© {new Date().getFullYear()} marci.balaton</p>
-          <p className="flex items-center gap-1.5">
-            {t(lang, dict.footer.rights)} <span className="text-accent">🌊</span>
-          </p>
+          <p>© {new Date().getFullYear()} tothmate.portfolio</p>
         </div>
       </footer>
     </div>

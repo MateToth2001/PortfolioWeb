@@ -8,25 +8,24 @@ export const dict = {
     contact: { hu: "Kapcsolat", en: "Contact" },
   },
   hero: {
-    hi: { hu: "Szia, én vagyok Marci 👋", en: "Hi, I'm Marci 👋" },
-    title: { hu: "Weboldalakat építek a Balaton partján.", en: "I build websites on the shores of Balaton." },
+    hi: { hu: "Szia, én Tóth Máté vagyok 👋", en: "Hi, I'm Tóth Máté 👋" },
+    title: { hu: "Kezdő weboldalakat készítek", en: "I create beginner websites" },
     typed: {
-      hu: ["balatoni apartmanoknak", "vendégházaknak", "nyaralóknak", "panzióknak"],
-      en: ["Balaton apartments", "guesthouses", "vacation rentals", "lakeside villas"],
+      hu: ["apartmanoknak", "vendégházaknak", "nyaralóknak", "panzióknak"],
+      en: ["apartments", "guesthouses", "vacation rentals", "lakeside villas"],
     },
     cta: { hu: "Nézd meg munkáim", en: "See my work" },
     ctaAlt: { hu: "Beszéljünk", en: "Let's chat" },
-    badge: { hu: "Szabad foglalások 2026 nyarára", en: "Booking summer 2026 spots" },
   },
   about: {
     eyebrow: { hu: "Rólam", en: "About me" },
-    title: { hu: "Egy fejlesztő, aki imádja a tavat.", en: "A developer who loves the lake." },
+    title: { hu: "Egy fejlesztő, aki segítene szeretne másokon a nagy weboldalak világában.", en: "A developer who wants to help others in the world of big websites." },
     body: {
-      hu: "Nyaranta Balatonfüreden nőttem fel, és láttam, hány csodás apartman bujkál a neten egy elavult Facebook oldal mögött. Azért építek weboldalakat, hogy a vendégek megtalálják őket — és a tulajdonosok végre nyugodtan ihassák meg a fröccsüket.",
-      en: "I grew up summering in Balatonfüred and watched countless beautiful apartments hide behind dusty Facebook pages. I build websites so guests can actually find them — and owners can finally enjoy their fröccs in peace.",
+      hu: "Gyerekkorom nyarait a Balatonnál töltöttem, és örökre belém ivódott a hely hangulata. Azóta vonzanak a balatoni apartmanok és vendégházak — és látom, hány csodás hely bujkál egy elavult Facebook oldal mögött. Azért építek weboldalakat, hogy a vendégek megtalálják őket, a tulajdonosok pedig végre nyugodtan ihassák meg a fröccsüket.",
+      en: "I spent my childhood summers at Lake Balaton, and the place left a lasting mark on me. Ever since, I've been drawn to Balaton apartments and guesthouses — and I keep seeing how many wonderful places hide behind an outdated Facebook page. I build websites so guests can actually find them, and owners can finally enjoy their well-earned fröccs in peace.",
     },
     facts: [
-      { hu: "30+ apartman online", en: "30+ apartments online" },
+      { hu: "Apartman online", en: "Apartments online" },
       { hu: "100% mobilbarát", en: "100% mobile-friendly" },
       { hu: "Saját foglalási widget", en: "Custom booking widget" },
     ],
@@ -77,9 +76,7 @@ export const dict = {
     send: { hu: "Küldés", en: "Send message" },
     sent: { hu: "Köszönöm! Hamarosan válaszolok 🌊", en: "Thanks! I'll get back to you soon 🌊" },
   },
-  footer: {
-    rights: { hu: "Készült szeretettel a Balaton partján.", en: "Made with love on the shores of Balaton." },
-  },
+  footer: {},
 } as const;
 
 export const t = (lang: Lang, value: { hu: string; en: string } | readonly string[] | string[]) => {
