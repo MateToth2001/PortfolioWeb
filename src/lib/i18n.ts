@@ -19,9 +19,9 @@ export const dict = {
   },
   about: {
     eyebrow: { hu: "Rólam", en: "About me" },
-    title: { hu: "Egy fejlesztő, aki segítene szeretne másokon a nagy weboldalak világában.", en: "A developer who wants to help others in the world of big websites." },
+    title: { hu: "Egy fejlesztő, aki szeretne segíteni másoknak a nagy weboldalak világában.", en: "A developer who wants to help others in the world of big websites." },
     body: {
-      hu: "Gyerekkorom nyarait a Balatonnál töltöttem, és örökre belém ivódott a hely hangulata. Azóta vonzanak a balatoni apartmanok és vendégházak — és látom, hány csodás hely bujkál egy elavult Facebook oldal mögött. Azért építek weboldalakat, hogy a vendégek megtalálják őket, a tulajdonosok pedig végre nyugodtan ihassák meg a fröccsüket.",
+      hu: "Gyerekkorom nyarait a Balatonnál töltöttem, és a hely hangulata máig velem maradt. Azóta vonzanak a balatoni apartmanok és vendégházak — és látom, hány csodás hely bújik meg egy elavult Facebook-oldal mögött. Weboldalakat készítek, hogy a vendégek megtalálják őket, a tulajdonosok pedig végre nyugodtan ihassák meg a fröccsüket.",
       en: "I spent my childhood summers at Lake Balaton, and the place left a lasting mark on me. Ever since, I've been drawn to Balaton apartments and guesthouses — and I keep seeing how many wonderful places hide behind an outdated Facebook page. I build websites so guests can actually find them, and owners can finally enjoy their well-earned fröccs in peace.",
     },
     facts: [

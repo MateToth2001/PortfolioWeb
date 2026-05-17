@@ -220,7 +220,7 @@ function Index() {
             {dict.projects.items.map((project) => (
               <article
                 key={project.name}
-                className="rounded-[2rem] border border-border bg-card p-6 shadow-soft"
+                className="rounded-[2rem] border border-border bg-card/80 p-6 shadow-soft"
               >
                 <div className="mb-4 flex items-center justify-between gap-3">
                   <span className="rounded-full bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-secondary-foreground">
