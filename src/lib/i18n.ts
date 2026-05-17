@@ -9,7 +9,7 @@ export const dict = {
   },
   hero: {
     hi: { hu: "Szia, én Tóth Máté vagyok 👋", en: "Hi, I'm Tóth Máté 👋" },
-    title: { hu: "Kezdő weboldalakat készítek", en: "I create beginner websites" },
+    title: { hu: "Weboldalakat tervezek", en: "I design websites" },
     typed: {
       hu: ["apartmanoknak", "vendégházaknak", "nyaralóknak", "panzióknak"],
       en: ["apartments", "guesthouses", "vacation rentals", "lakeside villas"],
@@ -63,6 +63,57 @@ export const dict = {
           hu: "Szezonális árak, vendégvélemények és helyi tippek egy boutique panziónak.",
           en: "Seasonal rates, guest reviews and local tips for a boutique guesthouse.",
         },
+      },
+    ],
+  },
+  how: {
+    eyebrow: { hu: "Munkafolyamat", en: "How I work" },
+    title: { hu: "Hogyan dolgozom", en: "How I work" },
+    hint: { hu: "Kattints vagy vidd rá az egeret a kártyákra", en: "Click or hover over the cards" },
+    cards: [
+      {
+        color: "#3ab5a0",
+        frontNumber: { hu: "01. lépés", en: "Step 01" },
+        frontTitle: { hu: "Egyeztetünk", en: "We discuss" },
+        backLine1: { hu: "Egy rövid hívás", en: "A quick call" },
+        backLine2: {
+          hu: "Megbeszéljük az elképzeléseidet — stílus, tartalom, határidő.",
+          en: "We discuss your vision — style, content, deadline.",
+        },
+        backLine3: { hu: "~30 perc", en: "~30 min" },
+      },
+      {
+        color: "#e07a40",
+        frontNumber: { hu: "02. lépés", en: "Step 02" },
+        frontTitle: { hu: "Megtervezem", en: "I design it" },
+        backLine1: { hu: "Design & szövegek", en: "Design & copy" },
+        backLine2: {
+          hu: "Jóváhagyásra küldöm, módosítás ingyenesen benne van.",
+          en: "I send it for approval; revisions are included.",
+        },
+        backLine3: { hu: "3–5 nap", en: "3–5 days" },
+      },
+      {
+        color: "#ba7517",
+        frontNumber: { hu: "03. lépés", en: "Step 03" },
+        frontTitle: { hu: "Megépítem", en: "I build it" },
+        backLine1: { hu: "Gyors & mobilbarát", en: "Fast & mobile-friendly" },
+        backLine2: {
+          hu: "Kétnyelvű weboldal, kész mire a szezon indul.",
+          en: "Bilingual website ready before the season starts.",
+        },
+        backLine3: { hu: "1–2 hét", en: "1–2 weeks" },
+      },
+      {
+        color: "#d4537e",
+        frontNumber: { hu: "04. lépés", en: "Step 04" },
+        frontTitle: { hu: "Élesítjük", en: "We launch it" },
+        backLine1: { hu: "Domain & utókövetés", en: "Domain & follow-up" },
+        backLine2: {
+          hu: "Beállítás, tesztelés, és utólagos módosítás is elérhető.",
+          en: "Setup, testing, and follow-up changes are available.",
+        },
+        backLine3: { hu: "Kész!", en: "Done!" },
       },
     ],
   },

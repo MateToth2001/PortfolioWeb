@@ -19,11 +19,8 @@ import { dict, t } from "@/lib/i18n";
 import { Navbar } from "@/components/Navbar";
 import { WaveDivider } from "@/components/WaveDivider";
 import { Typewriter } from "@/components/Typewriter";
-import heroIllustration from "@/assets/balaton-hero.jpg";
+import { HeroCardStack } from "@/components/HeroCardStack";
 import portrait from "@/assets/about-portrait.png";
-import project1 from "@/assets/project-1.jpg";
-import project2 from "@/assets/project-2.jpg";
-import project3 from "@/assets/project-3.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -47,6 +44,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   const [lang, setLang] = useState<Lang>("hu");
   const [sent, setSent] = useState(false);
+  const [activeCard, setActiveCard] = useState<number | null>(null);
 
   const onSubmit = (e: FormEvent) => {
     e.preventDefault();
@@ -65,11 +63,6 @@ function Index() {
     { name: "Mobile-first", icon: Smartphone },
     { name: "SEO", icon: Sparkles },
   ];
-
-  const projects = dict.projects.items.map((p, i) => ({
-    ...p,
-    image: [project1, project2, project3][i],
-  }));
 
   return (
     <div id="top" className="min-h-screen bg-background text-foreground">
@@ -97,7 +90,7 @@ function Index() {
             </h1>
             <p className="mt-6 max-w-xl text-lg text-foreground/70 md:text-xl">
               {lang === "hu"
-                ? "Friss, gyors és kétnyelvű weboldalak — hogy a balatoni vendégeid azonnal beleszeressenek a helybe, még mielőtt megérkeznek."
+                ? "Letisztult digitális élmény apartmanoknak — modern designnal, gyors működéssel és többnyelvű megjelenéssel."
                 : "Fresh, fast, bilingual websites — so your Balaton guests fall in love with the place before they even arrive."}
             </p>
 
@@ -119,24 +112,7 @@ function Index() {
           </div>
 
           <div className="relative md:col-span-5">
-            <div className="relative mx-auto aspect-square w-full max-w-md">
-              <div className="absolute inset-0 -rotate-3 rounded-[2.5rem] bg-sand" />
-              <div className="absolute inset-0 rotate-3 rounded-[2.5rem] bg-secondary" />
-              <img
-                src={heroIllustration}
-                alt="Lake Balaton illustration with sailboat"
-                width={1536}
-                height={1024}
-                className="relative z-10 h-full w-full rounded-[2.5rem] object-cover shadow-soft"
-              />
-              {/* floating chips */}
-              <div className="absolute -left-6 top-8 z-20 rounded-2xl bg-card px-3 py-2 text-xs font-bold shadow-soft animate-float">
-                <span className="mr-1">⛵</span> {lang === "hu" ? "Balatonfüred" : "Balatonfüred"}
-              </div>
-              <div className="absolute -right-4 bottom-10 z-20 rounded-2xl bg-accent px-3 py-2 text-xs font-bold text-accent-foreground shadow-soft animate-float-delayed">
-                <span className="mr-1">🌅</span> {lang === "hu" ? "naplemente garantálva" : "sunsets included"}
-              </div>
-            </div>
+            <HeroCardStack lang={lang} />
           </div>
         </div>
       </section>
@@ -232,49 +208,31 @@ function Index() {
           <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <div>
               <span className="text-xs font-black uppercase tracking-[0.25em] text-accent">
-                {t(lang, dict.projects.eyebrow)}
+                {t(lang, dict.nav.projects)}
               </span>
               <h2 className="mt-3 font-display text-4xl font-black md:text-5xl">
                 {t(lang, dict.projects.title)}
               </h2>
             </div>
-            <a href="#contact" className="text-sm font-bold text-accent hover:underline">
-              {lang === "hu" ? "A te apartmanod itt lehetne →" : "Your rental could be here →"}
-            </a>
           </div>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {projects.map((p, i) => (
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+            {dict.projects.items.map((project) => (
               <article
-                key={p.name}
-                className="group relative flex flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft transition hover:-translate-y-2 hover:shadow-lg"
-                style={{ rotate: `${i % 2 === 0 ? "-1deg" : "1deg"}` }}
+                key={project.name}
+                className="rounded-[2rem] border border-border bg-card p-6 shadow-soft"
               >
-                <div className="aspect-[4/3] overflow-hidden bg-secondary">
-                  <img
-                    src={p.image}
-                    alt={p.name}
-                    width={1024}
-                    height={768}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
-                  />
+                <div className="mb-4 flex items-center justify-between gap-3">
+                  <span className="rounded-full bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-secondary-foreground">
+                    {t(lang, project.place)}
+                  </span>
                 </div>
-                <div className="flex flex-1 flex-col gap-3 p-6">
-                  <div className="flex items-center justify-between">
-                    <h3 className="font-display text-xl font-bold">{p.name}</h3>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-secondary px-2.5 py-1 text-xs font-bold text-secondary-foreground">
-                      <MapPin className="h-3 w-3" />
-                      {t(lang, p.place)}
-                    </span>
-                  </div>
-                  <p className="text-sm text-foreground/70">{t(lang, p.desc)}</p>
-                  <a
-                    href="#"
-                    className="mt-auto inline-flex items-center gap-1.5 self-start text-sm font-bold text-accent hover:gap-3 transition-all"
-                  >
+                <h3 className="text-2xl font-black">{project.name}</h3>
+                <p className="mt-4 text-sm leading-relaxed text-foreground/70">{t(lang, project.desc)}</p>
+                <div className="mt-6">
+                  <a href="#contact" className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.25em] text-accent transition hover:text-primary">
                     {t(lang, dict.projects.view)}
-                    <ArrowRight className="h-4 w-4" />
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </a>
                 </div>
               </article>
@@ -311,13 +269,15 @@ function Index() {
 
             <div className="mt-6 flex gap-3">
               {[
-                { Icon: Github, href: "#" },
-                { Icon: Linkedin, href: "#" },
-                { Icon: Instagram, href: "#" },
+                { Icon: Github, href: "https://github.com/MateToth2001" },
+                { Icon: Linkedin, href: "https://www.linkedin.com/in/mate-toth-05a746239/?locale=hu-HU" },
+                { Icon: Instagram, href: "https://www.instagram.com/t.mate07/" },
               ].map(({ Icon, href }, i) => (
                 <a
                   key={i}
                   href={href}
+                  target="_blank"
+                  rel="noreferrer"
                   className="grid h-11 w-11 place-items-center rounded-full border border-border bg-card text-foreground/70 shadow-soft transition hover:-translate-y-1 hover:bg-accent hover:text-accent-foreground"
                 >
                   <Icon className="h-4 w-4" />
