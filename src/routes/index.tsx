@@ -91,7 +91,7 @@ function Index() {
               <span className="text-gradient-lake">{lang === "hu" ? "Weboldalakat" : "Websites"}</span>
               <br />
               {lang === "hu" ? "építek " : "for "}
-              <span className="relative inline-block">
+              <span className="relative inline-block min-w-[220px] md:min-w-[300px] lg:min-w-[380px]">
                 <Typewriter words={dict.hero.typed[lang] as unknown as string[]} className="text-accent" />
               </span>
             </h1>

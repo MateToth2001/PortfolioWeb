@@ -26,7 +26,7 @@ export function Typewriter({ words, className }: { words: string[]; className?: 
   }, [text, del, i, words]);
 
   return (
-    <span className={className}>
+    <span className={`whitespace-nowrap ${className}`}>
       {text}
       <span className="ml-0.5 inline-block w-[3px] -mb-1 h-[1em] bg-accent animate-blink align-middle" />
     </span>
